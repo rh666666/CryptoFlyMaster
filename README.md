@@ -118,7 +118,8 @@ CryptoFlyMaster/
 │       └── number_theory.py
 ├── stubs/                    # cfm-core / pyfiglet 的类型桩
 ├── tests/                    # 标准向量、契约与 CLI 测试
-└── .agents/skills/cfm/       # 供 agent 使用的 cfm 使用指南
+├── docs/cfm/SKILL.md         # cfm 使用指南（产品级 skill）
+└── vendor/                   # 离线依赖轮子（cfm-core）
 ```
 
 ## 开发
